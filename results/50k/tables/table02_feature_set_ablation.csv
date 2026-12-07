@@ -1,0 +1,5 @@
+Feature set,Features,Accuracy,ROC AUC,AUC std
+Clinical,4.0,0.759,0.8402,0.0061
+Recorded morphology,6.0,0.8966,0.966,0.0015
+Image-derived,20.0,0.8777,0.9517,0.0022
+Combined,30.0,0.9266,0.9829,0.0012

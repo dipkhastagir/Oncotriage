@@ -1,0 +1,3 @@
+borderline_case,Samples,Accuracy
+Typical morphology,172,0.9651
+Borderline morphology,28,0.6071

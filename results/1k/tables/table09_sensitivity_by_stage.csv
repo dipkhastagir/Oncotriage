@@ -1,0 +1,5 @@
+tumor_stage,Samples,Sensitivity
+Stage 1,33,0.7879
+Stage 2,29,0.9655
+Stage 3,23,0.9565
+Stage 4,13,1.0

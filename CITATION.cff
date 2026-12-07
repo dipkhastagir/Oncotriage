@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+title: "oncotriage: Leakage-safe machine learning for cancer triage with distribution-shift stress testing"
+type: software
+version: 1.0.0
+date-released: 2026-12-08
+license: MIT
+authors:
+  - name: "Oncotriage contributors"
+keywords:
+  - cancer triage
+  - histopathology
+  - data leakage
+  - distribution shift
+  - cost-sensitive learning
+  - synthetic data

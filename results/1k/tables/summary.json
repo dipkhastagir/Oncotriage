@@ -1,0 +1,48 @@
+{
+  "selected_model": "Gradient Boosting",
+  "train_samples": 800,
+  "test_samples": 200,
+  "cv_auc_mean": 0.9722,
+  "test_metrics": {
+    "Accuracy": 0.915,
+    "Balanced accuracy": 0.9149,
+    "Precision": 0.9175,
+    "Sensitivity": 0.9082,
+    "Specificity": 0.9216,
+    "F1": 0.9128,
+    "MCC": 0.8299,
+    "ROC AUC": 0.9818,
+    "Brier score": 0.0575
+  },
+  "test_accuracy_ci": "[0.8750, 0.9500]",
+  "test_auc_ci": "[0.9667, 0.9938]",
+  "top_features": [
+    "nucleus_count",
+    "patient_age",
+    "mean_nucleus_radius_px",
+    "family_history",
+    "smoker"
+  ],
+  "shift_validation": {
+    "Base hold-out": {
+      "accuracy": 0.915,
+      "roc_auc": 0.9818,
+      "roc_auc_ci": "[0.9667, 0.9938]"
+    },
+    "Mild": {
+      "accuracy": 0.912,
+      "roc_auc": 0.9754,
+      "roc_auc_ci": "[0.9675, 0.9822]"
+    },
+    "Moderate": {
+      "accuracy": 0.886,
+      "roc_auc": 0.9582,
+      "roc_auc_ci": "[0.9470, 0.9685]"
+    },
+    "Severe": {
+      "accuracy": 0.829,
+      "roc_auc": 0.919,
+      "roc_auc_ci": "[0.9015, 0.9355]"
+    }
+  }
+}

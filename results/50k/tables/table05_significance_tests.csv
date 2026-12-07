@@ -1,0 +1,4 @@
+Comparison,Best only correct,Other only correct,McNemar p,Bonferroni p,AUC difference,AUC difference 95% CI
+Gradient Boosting vs Logistic Regression,346,144,3.131e-20,9.392e-20,0.0116,"[0.0102, 0.0131]"
+Gradient Boosting vs Random Forest,167,114,0.00187,0.005611,0.0022,"[0.0015, 0.0029]"
+Gradient Boosting vs Neural Network,221,136,7.984e-06,2.395e-05,0.005,"[0.0041, 0.0059]"

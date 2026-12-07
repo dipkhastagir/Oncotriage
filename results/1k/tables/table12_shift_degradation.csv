@@ -1,0 +1,4 @@
+Scenario vs Base,AUC drop,AUC drop 95% CI,Accuracy drop,Accuracy drop 95% CI,Bootstrap P(AUC drop > 0)
+Mild,0.0066,"[-0.0093, 0.0212]",0.0032,"[-0.0400, 0.0450]",0.798
+Moderate,0.0238,"[0.0055, 0.0403]",0.0293,"[-0.0140, 0.0720]",0.996
+Severe,0.0625,"[0.0381, 0.0848]",0.0854,"[0.0380, 0.1300]",1.0

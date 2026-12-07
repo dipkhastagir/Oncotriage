@@ -1,0 +1,5 @@
+Model,Accuracy 95% CI,ROC AUC 95% CI
+Logistic Regression,"[0.8750, 0.9500]","[0.9536, 0.9887]"
+Random Forest,"[0.8500, 0.9350]","[0.9570, 0.9883]"
+Gradient Boosting,"[0.8750, 0.9500]","[0.9667, 0.9938]"
+Neural Network,"[0.8450, 0.9300]","[0.9440, 0.9843]"

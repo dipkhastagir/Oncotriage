@@ -1,0 +1,4 @@
+Scenario,Samples,Malignant share,Borderline share,Mean background intensity,Exact duplicates of training pool
+mild,1000,0.494,0.187,204.585,0
+moderate,1000,0.392,0.277,205.337,0
+severe,1000,0.309,0.394,201.587,0

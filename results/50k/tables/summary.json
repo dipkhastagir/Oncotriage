@@ -1,0 +1,26 @@
+{
+  "selected_model": "Gradient Boosting",
+  "train_samples": 40000,
+  "test_samples": 10000,
+  "cv_auc_mean": 0.9829,
+  "test_metrics": {
+    "Accuracy": 0.9255,
+    "Balanced accuracy": 0.9254,
+    "Precision": 0.9213,
+    "Sensitivity": 0.9321,
+    "Specificity": 0.9188,
+    "F1": 0.9267,
+    "MCC": 0.851,
+    "ROC AUC": 0.9831,
+    "Brier score": 0.0524
+  },
+  "test_accuracy_ci": "[0.9201, 0.9302]",
+  "test_auc_ci": "[0.9812, 0.9847]",
+  "top_features": [
+    "nucleus_count",
+    "patient_age",
+    "mean_nucleus_radius_px",
+    "family_history",
+    "smoker"
+  ]
+}
